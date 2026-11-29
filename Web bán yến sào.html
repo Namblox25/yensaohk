@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yến sào – Tổ yến thô, yến tinh chế, yến chưng sẵn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Be+Vietnam+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FDFBF7;--bg2:#F3EBDD;--ink:#2E261D;--mute:#6E6354;--line:#DDD2BF;--accent:#8C6A3F;--btn:#2E261D;--btn-ink:#FDFBF7;
+--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130F;--bg2:#211B15;--ink:#F1E9DB;--mute:#B3A794;--line:#3A3025;--accent:#C9A66B;--btn:#F1E9DB;--btn-ink:#17130F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17130F;--bg2:#211B15;--ink:#F1E9DB;--mute:#B3A794;--line:#3A3025;--accent:#C9A66B;--btn:#F1E9DB;--btn-ink:#17130F;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--sans);-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0;letter-spacing:.005em}
+h1{font-size:clamp(2.5rem,6.2vw,4.5rem)}
+h2{font-size:clamp(2rem,4vw,2.9rem)}
+h3{font-size:1.7rem}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.mute{color:var(--mute)}
+.todo{border-bottom:1px dashed var(--accent);color:var(--accent)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font:600 1.5rem/1 var(--serif);text-decoration:none}
+nav{display:flex;gap:28px;font-size:.92rem}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:12px 24px;border:1px solid var(--btn);background:var(--btn);color:var(--btn-ink);border-radius:999px;font:500 .95rem/1.2 var(--sans);text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn.sm{padding:9px 18px;font-size:.88rem}
+section{padding:96px 0}
+.alt{background:var(--bg2)}
+.hero{padding:72px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero p{font-size:1.1rem;color:var(--mute);margin:24px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.nest{width:100%;max-width:340px;justify-self:end;display:block}
+.nest .arch{fill:var(--bg2);stroke:var(--line);stroke-width:1.5}
+.nest .strand{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s ease-out .3s forwards}
+.nest .strand:nth-of-type(2){animation-delay:.7s}.nest .strand:nth-of-type(3){animation-delay:1.1s}.nest .strand:nth-of-type(4){animation-delay:1.5s}
+.nest text{font:400 13px var(--sans);fill:var(--mute)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.head{margin-bottom:48px}
+.head p{margin:16px 0 0;color:var(--mute)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.frame{aspect-ratio:4/5;border-radius:999px 999px 0 0;background:var(--bg2);border:1px dashed var(--line);display:grid;place-items:center;overflow:hidden;margin-bottom:24px;color:var(--mute);font-size:.85rem}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.product h3{margin-bottom:8px}
+.product p{color:var(--mute);margin-bottom:12px}
+.price{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;margin-top:20px;gap:12px}
+.price b{font:600 1.35rem var(--serif)}
+.price small{display:block;color:var(--mute);font-size:.8rem;line-height:1.3}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+dl{margin:0;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mute)}dd{margin:0}
+.use h3{font-size:1.45rem;margin-bottom:4px}
+.use div{margin-bottom:28px}
+.use p{color:var(--mute);margin:0}
+.note{font-size:.88rem;color:var(--mute);border-left:2px solid var(--accent);padding-left:14px;margin-top:8px}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+ol li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;padding:18px 0;border-bottom:1px solid var(--line)}
+ol li::before{content:counter(s);font:600 1.8rem/1 var(--serif);color:var(--accent)}
+ol b{display:block;font-weight:500}
+ol span{color:var(--mute);font-size:.95rem}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+blockquote{margin:0;border-top:1px solid var(--ink);padding-top:20px}
+blockquote p{font:500 1.3rem/1.4 var(--serif)}
+cite{font-style:normal;font-size:.88rem;color:var(--mute);display:block}
+.end{text-align:center}
+.end .wrap{display:flex;flex-direction:column;align-items:center}
+.end .cta{justify-content:center;margin:28px 0}
+.end p{margin-left:auto;margin-right:auto}
+footer{padding:28px 0;font-size:.85rem;color:var(--mute);border-top:1px solid var(--line)}
+.float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+@media (max-width:860px){
+section{padding:64px 0}.hero{padding:40px 0 64px}
+.hero .wrap,.two{grid-template-columns:1fr;gap:40px}
+.nest{justify-self:center;max-width:260px}
+.products,.reviews{grid-template-columns:1fr;gap:48px}
+.product{max-width:420px}
+nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nest .strand{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" data-brand>Tên thương hiệu</a>
+    <nav aria-label="Menu chính">
+      <a href="#san-pham">Sản phẩm</a>
+      <a href="#ve-yen">Về yến</a>
+      <a href="#cong-dung">Công dụng</a>
+      <a href="#danh-gia">Đánh giá</a>
+    </nav>
+    <a class="btn sm" data-zalo href="#lien-he">Nhắn Zalo</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Yến sào chọn kỹ cho bữa bồi bổ mỗi ngày</h1>
+        <p>Tổ yến thô, yến tinh chế và yến chưng sẵn. Nhắn Zalo để được tư vấn loại phù hợp và báo giá.</p>
+        <div class="cta">
+          <a class="btn" data-zalo href="#lien-he">Đặt hàng qua Zalo</a>
+          <a class="btn ghost" href="#san-pham">Xem sản phẩm</a>
+        </div>
+      </div>
+      <svg class="nest" viewBox="0 0 320 400" role="img" aria-label="Khung ảnh tổ yến">
+        <path class="arch" d="M10 398V170a150 150 0 0 1 300 0v228z"/>
+        <path class="strand" pathLength="1" d="M60 300Q160 400 260 300"/>
+        <path class="strand" pathLength="1" d="M74 288Q160 372 246 288"/>
+        <path class="strand" pathLength="1" d="M90 276Q160 344 230 276"/>
+        <text x="160" y="150" text-anchor="middle">Ảnh tổ yến</text>
+      </svg>
+    </div>
+  </section>
+
+  <section id="san-pham" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <h2>Ba dạng yến, tùy cách bạn dùng</h2>
+        <p>Giá thay đổi theo trọng lượng và thời điểm. Nhắn Zalo để nhận bảng giá mới nhất.</p>
+      </div>
+      <div class="products" id="products"></div>
+    </div>
+  </section>
+
+  <section id="ve-yen">
+    <div class="wrap two">
+      <div>
+        <h2>Từ nhà yến đến tay bạn</h2>
+        <p class="mute" style="margin-top:20px">Tổ yến do chim yến làm nên từ nước bọt, được thu hoạch ở nhà yến hoặc hang đảo rồi làm sạch, phân loại trước khi đến với người dùng.</p>
+        <p class="mute"><span data-brand>Tên thương hiệu</span> giới thiệu câu chuyện của mình ở đây: <span class="todo">[vài câu về người làm yến, vì sao bạn chọn bán yến]</span>.</p>
+      </div>
+      <dl>
+        <div><dt>Nguồn gốc</dt><dd class="todo">[tên vùng / nhà yến]</dd></div>
+        <div><dt>Làm sạch</dt><dd class="todo">[cách làm sạch: thủ công, nhặt lông…]</dd></div>
+        <div><dt>Đóng gói</dt><dd class="todo">[hộp, hũ, hút chân không…]</dd></div>
+        <div><dt>Giao hàng</dt><dd class="todo">[khu vực giao, thời gian giao]</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="cong-dung" class="alt">
+    <div class="wrap two">
+      <div class="use">
+        <h2 style="margin-bottom:40px">Công dụng và cách dùng</h2>
+        <div><h3>Bồi bổ hằng ngày</h3><p>Tổ yến là thực phẩm giàu đạm, thường được dùng để bồi bổ cho người mới ốm dậy, người lớn tuổi và người ăn uống kém.</p></div>
+        <div><h3>Vị thanh, dễ ăn</h3><p>Yến chưng nhẹ vị, hợp dùng vào buổi sáng hoặc trước khi ngủ.</p></div>
+        <p class="note">Yến sào là thực phẩm, không phải thuốc và không thay thế thuốc chữa bệnh.</p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:12px">Cách chưng yến tại nhà</h3>
+        <ol>
+          <li><div><b>Ngâm</b><span>Yến tinh chế ngâm 30–40 phút, yến thô ngâm 2–3 tiếng trong nước sạch.</span></div></li>
+          <li><div><b>Làm sạch</b><span>Với yến thô, nhặt hết lông và tạp chất, rồi tách thành sợi vừa ăn.</span></div></li>
+          <li><div><b>Chưng</b><span>Chưng cách thủy 15–20 phút cùng chút đường phèn.</span></div></li>
+          <li><div><b>Dùng</b><span>Ăn nóng hoặc nguội, nên dùng trong ngày. Yến chưng sẵn bảo quản ngăn mát, dùng theo hạn in trên hũ.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="danh-gia">
+    <div class="wrap">
+      <div class="head"><h2>Khách hàng nói gì</h2></div>
+      <div class="reviews">
+        <blockquote><p>“Yến sợi đều, ngâm nở đẹp, chưng lên thơm nhẹ. Cả nhà đều dễ ăn.”</p><cite>Khách hàng A <span class="todo">[mẫu, thay bằng đánh giá thật]</span></cite></blockquote>
+        <blockquote><p>“Mình đặt yến chưng sẵn để biếu, đóng gói gọn gàng, nhắn Zalo được tư vấn rất nhanh.”</p><cite>Khách hàng B <span class="todo">[mẫu, thay bằng đánh giá thật]</span></cite></blockquote>
+        <blockquote><p>“Lần đầu mua yến thô nên hỏi nhiều, bên shop hướng dẫn cách sơ chế rất kỹ.”</p><cite>Khách hàng C <span class="todo">[mẫu, thay bằng đánh giá thật]</span></cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="lien-he" class="alt end">
+    <div class="wrap">
+      <h2>Đặt hàng chỉ một tin nhắn</h2>
+      <p class="mute" style="margin-top:16px">Nhắn Zalo hoặc gọi điện, bạn sẽ được tư vấn loại yến phù hợp và nhận báo giá.</p>
+      <div class="cta">
+        <a class="btn" data-zalo href="#lien-he">Nhắn Zalo</a>
+        <a class="btn ghost" data-tel href="#lien-he"><span data-phone>0900 000 000</span></a>
+      </div>
+      <p class="mute todo">[Địa chỉ cửa hàng, giờ làm việc]</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 <span data-brand>Tên thương hiệu</span>. Yến sào là thực phẩm, không phải thuốc.</div></footer>
+<a class="btn float" data-zalo href="#lien-he">Zalo</a>
+
+<script>
+/* ===== Sửa thông tin của bạn ở đây ===== */
+const SHOP = { name: "Tên thương hiệu", zalo: "0900000000", phone: "0900000000" };
+const PRODUCTS = [
+  { name: "Tổ yến thô", desc: "Nguyên tổ, còn lông nhỏ, cần ngâm và làm sạch trước khi chưng. Hợp người thích tự sơ chế.", unit: "Tính theo gram", price: "Liên hệ", img: "" },
+  { name: "Yến tinh chế", desc: "Đã làm sạch lông, sợi yến đều, chỉ cần ngâm rồi chưng. Tiện cho gia đình bận rộn.", unit: "Tính theo gram", price: "Liên hệ", img: "" },
+  { name: "Yến chưng sẵn", desc: "Hũ yến chưng đường phèn, mở nắp là dùng. Tiện để biếu hoặc dùng hằng ngày.", unit: "Tính theo hũ hoặc hộp", price: "Liên hệ", img: "" }
+];
+/* ======================================= */
+const digits = s => String(s).replace(/\D/g, "");
+document.title = "Yến sào " + SHOP.name + " – Tổ yến thô, yến tinh chế, yến chưng sẵn";
+document.querySelectorAll("[data-brand]").forEach(e => e.textContent = SHOP.name);
+document.querySelectorAll("[data-zalo]").forEach(e => { e.href = "https://zalo.me/" + digits(SHOP.zalo); e.target = "_blank"; e.rel = "noopener"; });
+document.querySelectorAll("[data-tel]").forEach(e => e.href = "tel:" + digits(SHOP.phone));
+document.querySelectorAll("[data-phone]").forEach(e => e.textContent = SHOP.phone);
+document.getElementById("products").innerHTML = PRODUCTS.map(p => `
+  <article class="product">
+    <div class="frame">${p.img ? `<img src="${p.img}" alt="${p.name}">` : "Ảnh sản phẩm"}</div>
+    <h3>${p.name}</h3>
+    <p>${p.desc}</p>
+    <div class="price"><div><b>${p.price}</b><small>${p.unit}</small></div>
+    <a class="btn ghost sm" href="https://zalo.me/${digits(SHOP.zalo)}" target="_blank" rel="noopener">Đặt qua Zalo</a></div>
+  </article>`).join("");
+</script>
+</body>
+</html>
